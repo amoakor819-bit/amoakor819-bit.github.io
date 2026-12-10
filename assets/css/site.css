@@ -500,12 +500,6 @@ a.pub:hover{padding-left:10px;background:linear-gradient(90deg,var(--accent-soft
   padding-bottom:13px;border-bottom:1px solid var(--line-2);margin-bottom:13px}
 .skill-col li{font-size:14.2px;color:var(--text-2);padding:6px 0;line-height:1.4}
 
-/* ---------- placeholder ---------- */
-.todo{border:1px dashed #2C3A63;background:linear-gradient(180deg,rgba(91,124,255,.07),rgba(91,124,255,.02));border-radius:13px;padding:16px 18px;margin-top:24px}
-.todo .k{display:inline-flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.todo .k::before{content:"";width:5px;height:5px;background:var(--accent);transform:rotate(45deg)}
-.todo p{font-size:14px;color:var(--text-2);margin-top:9px;line-height:1.6}
-.todo.inline{margin-top:14px;padding:12px 14px}
 
 /* ---------- CTA ---------- */
 .cta{border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(32px,5vw,68px);background:
