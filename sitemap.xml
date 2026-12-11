@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://amoakor819-bit.github.io/</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/work.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/research.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/consulting.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/work/eai-research-intelligence-platform.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/work/academic-research-navigator.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/work/afcfta-tradebridge-ai.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/work/lexai.html</loc></url>
-  <url><loc>https://amoakor819-bit.github.io/research/ai-and-teaching-professionals.html</loc></url>
+  <url><loc>https://amoakor819-bit.github.io/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/about.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/experience.html</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/work.html</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/research.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/skills.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/contact.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/consulting.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/work/eai-research-intelligence-platform.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/work/academic-research-navigator.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/work/afcfta-tradebridge-ai.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/work/lexai.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://amoakor819-bit.github.io/research/ai-and-teaching-professionals.html</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
 </urlset>
